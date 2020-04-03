@@ -22,6 +22,8 @@ help(polar_correction)
 
 Using the documentation summoned above, you will be able to automatically generate stable viscous polars with Xfoil, save them and load them for further use.
 
+For the automation to run, **you must have an Xfoil binary in your computer's PATH env. variable**. We have chosen not to equip this program with a built-in binary, as some previous automations have done, to allow for machine-specific compilation of Xfoil.
+
 ## Building a fuselage
 
 After defining parameters with:
