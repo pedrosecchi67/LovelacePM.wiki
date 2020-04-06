@@ -197,3 +197,6 @@ plot_Cds(sld, wings=[horz_emp])
 plot_Cms(sld, wings=[horz_emp])
 plot_gammas(sld, wings=[horz_emp])
 ```
+# About vertical lifting surfaces
+
+**To correctly model vertical lifting surfaces, it is paramount to read the section on dihedral of [Tutorial 3](https://github.com/pedrosecchi67/LovelacePM/wiki/Tutorial-3---Fuselages,-vertical-fins-and-dihedral)**.
