@@ -8,6 +8,8 @@ You can install LovelacePM's most recent stable distribution via pip:
 pip3 install LovelacePM
 ```
 
+**Note that, on Windows, pip might require that you install [Visual C++ Compiler for Python](https://wiki.python.org/moin/WindowsCompilers), which is needed for compilation of FORTRAN modules.**
+
 Or else clone this repository, navigate to its folder and execute:
 
 ```
