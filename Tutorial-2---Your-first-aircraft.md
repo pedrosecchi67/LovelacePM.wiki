@@ -140,6 +140,8 @@ fuselage.patchcompose(leftqueue=[wing_left], rightqueue=[wing_right], xdisc=60, 
     thdisc_upleft=5, thdisc_downleft=5, thdisc_downright=5, thdisc_upright=5)
 ```
 
+Providing argument in format ```ydisc=[20, 30, 20]``` can also allow you to discretize each wing quadrant individually in a multi-quadrant wing.
+
 Note the arguments "leftqueue", "rightqueue", etc. in the "fuselage.patchcompose" method. They are lists identifying the lifting surfaces which are connected to the body a given side of it, ordered in x-axis's positive direction.
 
 Arguments "thdisc_downleft", "thdisc_upright", etc. identify the angular discretization (in number of panels) specified for the body between queues "lowqueue" and "leftqueue", "upqueue" and "rightqueue", etc.
