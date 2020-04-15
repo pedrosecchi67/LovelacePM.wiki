@@ -105,6 +105,37 @@ horz_emp=wing(sld, wingquads=[horz_emp_left, horz_emp_right])
 
 Note that argument ```inverse``` in our wing section constructors can apply an inverted airfoil to our horizontal tail. Argument ```incidence``` also provides control over incidence and twist.
 
+## Vertical lifting surfaces
+
+For this tutorial we will not use a vertical tail for simplicity. For information on how to create one, however, you can use the piece of code below.
+
+For a vertical tail, we can use:
+
+```
+#vertical tail (empenage)
+vertemp_root=wing_section(c=empv_c, afl='atr_rud', CA_position=np.array([cabin_length-cabin_aft_projection+tailcone_length-0.75*empv_c-empv_offset, 0.0, empv_height]), \
+    gamma=-90.0, xdisc=15)
+
+vertemp_tip=wing_section(c=empv_c*empv_taper, afl='atr_rud', CA_position=np.array([cabin_length-cabin_aft_projection+tailcone_length-0.75*empv_c-empv_offset, 0.0, empv_height+empv_b]), \
+    gamma=-90.0, xdisc=15, closed=True)
+
+vertemp_quad=wing_quadrant(sld, sect1=vertemp_tip, sect2=vertemp_root)
+vertemp=wing(sld, wingquads=[vertemp_quad])
+
+#trimming our lowest section so as to not penetrate the fuselage
+vertemp.trim_bybody(fuselage, sectside=2)
+```
+
+You can see that, in defining sections for our vertical tail, we have added an extra argument we hadn't used before:
+
+```
+... gamma=-90.0, ...
+```
+
+Variable gamma indicates an angle by which your airfoil will be rotated around x-axis before being applied into a wing section.
+
+In a vertical fin, gamma should be set to -90 degrees so as to give us a downward pointing surface, on z-axis. ```gamma=-90.0``` specifies that our airfoil should be projected into xy plane, and not into yz plane as it would be with default value ```gamma=0.0```
+
 ## Viscous corrections for non-lifting bodies
 
 While our boundary layer solver ([check it out! =D]( https://github.com/pedrosecchi67/chochoBL)) is not yet ready, you can apply an approximate, flat-plate friction coefficient based parasite drag correction to your fuselage:
@@ -199,6 +230,3 @@ plot_Cds(sld, wings=[horz_emp])
 plot_Cms(sld, wings=[horz_emp])
 plot_gammas(sld, wings=[horz_emp])
 ```
-# About vertical lifting surfaces
-
-**To correctly model vertical lifting surfaces, it is paramount to read the section on dihedral of [Tutorial 3](https://github.com/pedrosecchi67/LovelacePM/wiki/Tutorial-3---Fuselages,-vertical-fins-and-dihedral)**.
