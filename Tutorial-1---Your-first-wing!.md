@@ -45,6 +45,8 @@ left_tip_sect=wing_section(afl='onerad', c=croot*taper, CA_position=np.array([b*
 right_tip_sect=wing_section(afl='onerad', c=croot*taper, CA_position=np.array([b*tan(radians(sweep)), b, 0.0]), closed=True, xdisc=30, sweep=sweep)
 ```
 
+File for airfoil "onerad.dat" [(you can get it here in Selig format)](http://airfoiltools.com/airfoil/seligdatfile?airfoil=oa209-il) should be in your directory for the code above to fetch the airfoil's coordinates.
+
 In the code above:
 * ```CA_position``` defines the section's quarter chord position.
 * Argument ```afl``` indicates the name of a Selig format (with extension ".dat") airfoil file located within you analysis directory. Another directory can be selected with keyword argument ```afldir```;
