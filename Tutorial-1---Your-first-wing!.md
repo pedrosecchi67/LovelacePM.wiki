@@ -106,4 +106,11 @@ The methods called above should give you aerodynamic coefficients and pressure c
 
 ![ONERAM6_CLdist](https://user-images.githubusercontent.com/45898359/78395400-cc025980-75c3-11ea-8fd9-4fc96c74ef5b.png)
 
-(Note that, since our first analysis was purely inviscid, some weird drag coefficients may arise. That is perfectly natural and will be overridden as we add viscous corrections.)
+(Note that, since our first analysis was purely inviscid, some weird drag coefficients may arise. That is perfectly natural and will be overridden as we add viscous corrections. Check the next tutorial for further guidance on how to add them.)
+
+You can also re-run calculations after changing parameters with method ```acft.resolve()```, which has the same structure as ```acft.eulersolve()```:
+
+```
+acft.edit_parameters({'a':10.0})
+acft.resolve()
+```
