@@ -91,11 +91,11 @@ wing_left.trim_bybody(fuselage, sectside=2) #trims right side
 We can then assemble a horizontal tail with:
 
 ```
-stabsect1=wing_section(CA_position=np.array([fuselage_rearlen, -0.3, 0.3]), inverse=True, c=0.05, incidence=-radians(0.0), xdisc=30, \
+stabsect1=wing_section(CA_position=np.array([fuselage_rearlen, -0.3, 0.3]), inverse=True, c=0.05, incidence=0.0, xdisc=30, \
     correction=n4412_polar, Re=Uinf*rho*0.05/mu, closed=True)
-stabsect2=wing_section(CA_position=np.array([fuselage_rearlen, 0.0, 0.3]), inverse=True, c=0.1, incidence=-radians(0.0), xdisc=30, \
+stabsect2=wing_section(CA_position=np.array([fuselage_rearlen, 0.0, 0.3]), inverse=True, c=0.1, incidence=0.0, xdisc=30, \
     correction=n4412_polar, Re=Uinf*rho*0.1/mu, closed=True)
-stabsect3=wing_section(CA_position=np.array([fuselage_rearlen, 0.3, 0.3]), inverse=True, c=0.05, incidence=-radians(0.0), xdisc=30, \
+stabsect3=wing_section(CA_position=np.array([fuselage_rearlen, 0.3, 0.3]), inverse=True, c=0.05, incidence=0.0, xdisc=30, \
     correction=n4412_polar, Re=Uinf*rho*0.05/mu, closed=True)
 
 horz_emp_left=wing_quadrant(sld, sect1=stabsect1, sect2=stabsect2)
