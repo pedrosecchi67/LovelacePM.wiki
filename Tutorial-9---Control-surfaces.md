@@ -18,7 +18,8 @@ The argument structure used above is:
 
 * ```control_names```: a list with names for each control surface implementation;
 * ```control_axpercs_x```: a list of lists with percentages-of-chord positions for the control axis. ```control_names=['aileron', 'tab'], control_axpercs_x=[[0.5, 0.7], [0.9, 0.95]]```, for example, defines a control axis for ```aileron``` control surface at 50% of chord in section ```sect1``` and 70% of chord in section ```sect2```. The same goes for control ```tab```;
-* ```control_axpercs_thickness```: with the same structure as ```control_axpercs_x```, to define z-axis position of the control surface's axis based on airfoil thickness percentages.
+* ```control_axpercs_thickness```: with the same structure as ```control_axpercs_x```, to define z-axis position of the control surface's axis based on airfoil thickness percentages;
+* ```control_multipliers```: a list with multipliers to be applied to each control surface, in the specific realm of a single wing quadrant. Default is 1.0. Can be set to negative and positive values on different quadrants to produce antissimetric deflection for ailerons.
 
 You can control your surfaces from ```aircraft``` class using method ```aircraft.edit_parameters()```:
 
