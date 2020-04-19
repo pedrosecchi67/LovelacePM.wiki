@@ -28,6 +28,10 @@ acft.edit_parameters({'Uinf':10.0, 'aileron':20.0, 'tab':-5.0})
 
 They should be displayed with ```acft.parameter_report()``` along with freestream parameters.
 
+Lift distribution for the example above (50% span aileron on NACA-4412 wing):
+
+![control_Cls](https://user-images.githubusercontent.com/45898359/79691070-d2373d80-8233-11ea-8b6d-2c2baf4618ff.png)
+
 ## On issues
 
 Control surface modelling is still a beta feature. Please notify our community if errors arise during its usage.
