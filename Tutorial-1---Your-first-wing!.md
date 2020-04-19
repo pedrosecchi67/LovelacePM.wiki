@@ -114,3 +114,5 @@ You can also re-run calculations after changing parameters with method ```acft.r
 acft.edit_parameters({'a':10.0})
 acft.resolve()
 ```
+
+To save RAM, you can also delete your AIC matrixes using ```sld.aic_memory_clean()``` before other tasks are ran.
