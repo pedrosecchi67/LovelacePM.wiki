@@ -8,6 +8,8 @@ LovelacePM gives you the option of creating, saving and loading viscous polars f
 
 On python, you can use LovelacePM's built-in Xfoil automation to produce viscous polars.
 
+For the automation to run, **you must have an Xfoil binary in your computer's PATH env. variable**. We have chosen not to equip this program with a built-in binary, as some previous automations have done, to allow for machine-specific compilation of Xfoil.
+
 With airfoil file "n0012.dat" on your "/home/users/johndoe/LLPM" folder, you can use:
 
 ```
