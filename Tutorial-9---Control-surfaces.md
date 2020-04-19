@@ -27,3 +27,7 @@ acft.edit_parameters({'Uinf':10.0, 'aileron':20.0, 'tab':-5.0})
 ```
 
 They should be displayed with ```acft.parameter_report()``` along with freestream parameters.
+
+## On issues
+
+Control surface modelling is still a beta feature. Please notify our community if errors arise during its usage.
