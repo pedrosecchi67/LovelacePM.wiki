@@ -2,6 +2,17 @@
 
 ![fullconfig](https://user-images.githubusercontent.com/45898359/78396698-30beb380-75c6-11ea-843e-53c584986937.png)
 
+## Setting up the multiprocessing guard
+
+Like we did in our last tutorial, we can add the default LovelacePM Windows recursive multiprocessing guard as:
+
+```
+from LovelacePM import *
+if multiprocess_guard():
+    sld=Solid()
+    #...
+```
+
 ## Creating a viscous polar
 
 You can use our Xfoil automation to generate a viscous polar with:
