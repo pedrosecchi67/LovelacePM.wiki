@@ -25,6 +25,18 @@ from LovelacePM import *
 from LovelacePM.documentation import *
 ```
 
+## Adding a Windows multiprocessing recursion guard
+
+On Windows, a script which executes a default multiprocessing package dependent program (such as LovelacePM) needs a guard against recursive multiprocessing. LovelacePM implements it with a function called ```multiprocess_guard()```, which you can use as:
+
+```
+from LovelacePM import *
+if multiprocess_guard():
+    #do everything here
+```
+
+This guard is close to the standard ```if __name__=='__main__'``` guard, but allows your script to be ran from APIs which execute it as a subprocess other than "main" (such as [openMDAO](https://openmdao.org/)).
+
 ## Defining a solid
 
 LovelacePM bases its analysis on Solid class, the instances of which contain information about vortexes, panels and solution results. To instantiate a solid, simply use:
