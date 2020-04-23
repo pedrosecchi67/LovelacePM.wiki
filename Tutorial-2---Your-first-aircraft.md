@@ -212,7 +212,7 @@ A command which runs our simulation with one wake roll-up iteration.
 After it, we'll have our geometry:
 
 ```
-acft.plotgeometry(velfield=False)
+acft.plotgeometry()
 ```
 
 ![WakeRollup](https://user-images.githubusercontent.com/45898359/78399675-babd4b00-75cb-11ea-9eb1-8be95c23d963.png)
