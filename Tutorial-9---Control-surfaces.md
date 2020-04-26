@@ -33,6 +33,18 @@ Lift distribution for the example above (50% span aileron on NACA-4412 wing):
 
 ![control_Cls](https://user-images.githubusercontent.com/45898359/79691070-d2373d80-8233-11ea-8b6d-2c2baf4618ff.png)
 
+Note that **control surface parameters are incorporated in the aircraft's mesh geometry. This implies that, when re-running a simulation, the user must re-run ```patchcompose``` and ```eulersolve``` functions, not just ```acft.resolve()```**.
+
+## Hinge moments
+
+You can obtain hinge moments for the control surfaces on a certain wing quadrant using method ```wing_quadrant.hinge_moments()```, as in:
+
+```
+# ...
+acft.eulersolve()
+print(wngqd1.hinge_moments())
+# would print {'aileron': -1.733346629083214, 'tab': 0.035789510208054764}
+```
 ## On issues
 
 Control surface modelling is still a beta feature. Please notify our community if errors arise during its usage.
